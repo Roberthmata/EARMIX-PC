@@ -1,0 +1,10 @@
+image: Visual Studio 2022
+install:
+    - ps: Install-Product node 20
+    - npm install
+build_script:
+    - npm run dist
+test: off
+artifacts:
+    - path: dist\*.exe
+    name: EARMIX-EXE
