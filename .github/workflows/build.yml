@@ -3,6 +3,10 @@ on:
   workflow_dispatch:
   push:
 jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hola
   build:
     runs-on: windows-2022
     steps:
