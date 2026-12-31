@@ -32,7 +32,7 @@ setInterval(function(){
   var login = document.getElementById('login');
   var btn = document.querySelector('button[onclick*="descargaEarmix"]');
   if(!btn) return;
-  var enLogin = login && getComputedStyle(login).display !== 'none' && login.offsetParent !== null;
+  var enLogin = login && login.classList.contains('activa');
   btn.style.display = enLogin ? 'block' : 'none';
 }, 500);
   </script>
