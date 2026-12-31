@@ -31,8 +31,8 @@
 setInterval(function(){
   var login = document.getElementById('login');
   var btn = document.querySelector('button[onclick*="descargaEarmix"]');
-  if(!btn) return;
-  var enLogin = login && login.classList.contains('activa');
+  var login = document.querySelector('.pantalla.activa input[type="password"]');
+var enLogin = !!login;
   btn.style.display = enLogin ? 'block' : 'none';
 }, 500);
   </script>
